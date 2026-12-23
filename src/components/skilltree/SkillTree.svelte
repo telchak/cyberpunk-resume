@@ -600,7 +600,7 @@
     top: 50%;
     left: 50%;
     background-image: url('/skilltree/perks.png');
-    background-size: 2250px 2028px;
+    background-size: 2250px 2208px;
     background-repeat: no-repeat;
     transform-origin: center;
   }

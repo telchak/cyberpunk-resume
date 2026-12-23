@@ -8,7 +8,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 
 const BASE = 'https://www.cyberpunk.net/build/images/';
 const FILES = {
-  'perks.png': 'maxed-9a8780b7.png', // perk icons, maxed state
+  'perks.png': 'maxed-bd2d28a9.png', // perk icons, maxed state
   'cables.png': 'maxed-ab33beb4.png', // perk-to-milestone cables, maxed state
   'bg.webp': 'bg-70388ab4.webp',
   'tile-master.png': 'tile-master-maxed-472133c0.png',
@@ -18,7 +18,7 @@ const FILES = {
   'tile-perk.png': 'tile-perk-maxed-2ca6eb4f.png',
   'target.svg': 'target-c10dde9d.svg',
   // Skills not acquired yet: locked tile, "not connected" icons and cables, partly invested perks.
-  'perks-locked.png': 'not_connected-dff9bee3.png',
+  'perks-locked.png': 'not_connected-8053a521.png',
   'cables-locked.png': 'not_connected-71149b76.png',
   'tile-perk-locked.png': 'tile-perk-locked-9e403d87.png',
   'tile-milestone-invested.png': 'tile-milestone-invested-f0e6d754.png',

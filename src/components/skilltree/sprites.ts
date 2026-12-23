@@ -1,8 +1,8 @@
 // Perk icons of the official Cyberpunk 2077 build planner (cyberpunk.net), by perk name:
-// [x, y, width, height] of each icon in the planner's sprite sheets (2250x2028): public/skilltree/perks.png
+// [x, y, width, height] of each icon in the planner's sprite sheets (2250x2208): public/skilltree/perks.png
 // for acquired skills, perks-locked.png (same layout) for the others.
 // Downloaded by scripts/fetch-planner-assets.mjs. Artwork © CD PROJEKT RED.
-export const SPRITE_SIZE = [2250, 2028] as const;
+export const SPRITE_SIZE = [2250, 2208] as const;
 
 export const SPRITES: Record<string, readonly [number, number, number, number]> = {
   EDGERUNNER: [0, 768, 252, 256],
